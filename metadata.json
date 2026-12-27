@@ -1,0 +1,6 @@
+{
+  "name": "Desk 1.0",
+  "description": "A black-and-white retro desktop launcher with tiled group windows and custom app organization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
